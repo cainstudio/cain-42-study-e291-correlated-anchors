@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e291-correlated-anchors-2026-11-25",
+  "seal": "OMEGA-000000246",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T15:20:06Z",
+  "sealed_merkle_root": "96a24abf1bb5456efa782754af4d9a018cdbfb95f3190f683684ce826fae63a8",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]

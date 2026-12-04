@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e291-correlated-anchors-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e291-correlated-anchors-2026-11-25/",
+   "decision_id": "fd_6b3a5d9b511a4991a0bbae30",
+   "ip_flagged": 0,
+   "merkle_root": "96a24abf1bb5456efa782754af4d9a018cdbfb95f3190f683684ce826fae63a8",
+   "seal_label": "OMEGA-000000246",
+   "seal_number": 246,
+   "sealed_at": "2026-11-25T15:20:06Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e291_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e291.verification.v1\", \"evolution\": \"E291\", \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\", \"checks\": 16, \"passed\": 16, \"failed\": "
+  }
+ }
+}
